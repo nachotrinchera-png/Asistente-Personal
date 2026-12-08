@@ -234,6 +234,15 @@ Assemble all extracted data into a structured JSON payload for the PDF generator
 
 ### STEP 5: GENERATE THE PDF
 
+> **Properties in Spain (or whenever the user writes in Spanish): use the Spanish generator.**
+> `generate_realestate_pdf_es.py` produces the report in Spanish with € and m². Its JSON format is NOT the one shown in Step 4: copy `ejemplo_es.json` (same folder) and replace every value with data from the PROPERTY-*.md files. Every field is required — the script refuses to run if one is missing, because the original generator silently fills gaps with US demo data (a house in Austin, TX). Write "No consta" or "n/d" for unknown values; never invent numbers. Keep table cells short (comps "address" ≤ 18 characters, "distance"/notes ≤ 14) so they do not overflow. Name the output `PROPERTY-REPORT-<Address>.pdf`, one PDF per property, and render the pages to check the layout before delivering.
+>
+> ```bash
+> python3 "$(git rev-parse --show-toplevel)"/.claude/skills/realestate/scripts/generate_realestate_pdf_es.py datos.json PROPERTY-REPORT-<Address>.pdf
+> ```
+>
+> The English script below is for US properties. Its real JSON keys also differ from Step 4 (see `get_demo_data()` in the script).
+
 Run the PDF generation script:
 
 ```bash

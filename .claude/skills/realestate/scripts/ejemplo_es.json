@@ -1,0 +1,306 @@
+{
+ "address": "Calle de Nuria 68, Mirasierra, 28034 Madrid",
+ "price": "743.000 € (8.076 €/m²)",
+ "date": "8 de diciembre de 2026",
+ "overall_score": 53,
+ "property_details": {
+  "beds": "3",
+  "baths": "No consta (se supone 2)",
+  "sqft": "92 m² (¿útiles o construidos?)",
+  "year_built": "No consta",
+  "lot_size": "4ª ext., ascensor, garaje",
+  "property_type": "Piso"
+ },
+ "categories": {
+  "Valor y comparables": {
+   "score": 47,
+   "weight": "25%"
+  },
+  "Potencial de ingresos": {
+   "score": 34,
+   "weight": "20%"
+  },
+  "Calidad del barrio": {
+   "score": 79,
+   "weight": "20%"
+  },
+  "Potencial de inversión": {
+   "score": 49,
+   "weight": "20%"
+  },
+  "Condiciones de mercado": {
+   "score": 56,
+   "weight": "15%"
+  }
+ },
+ "comps": [
+  {
+   "address": "C/ Nuria (reformado)",
+   "price": "749.900 €",
+   "sqft": "100",
+   "price_sqft": "7.499",
+   "sold_date": "3",
+   "distance": "Reforma total"
+  },
+  {
+   "address": "Mirasierra (Gilmar)",
+   "price": "735.000 €",
+   "sqft": "97",
+   "price_sqft": "7.577",
+   "sold_date": "3",
+   "distance": "Garaje, pisc."
+  },
+  {
+   "address": "C/ Costa Brava",
+   "price": "629.000 €",
+   "sqft": "97",
+   "price_sqft": "6.485",
+   "sold_date": "2",
+   "distance": "Sin garaje"
+  },
+  {
+   "address": "C/ Cerro Castañar",
+   "price": "590.000 €",
+   "sqft": "81",
+   "price_sqft": "7.284",
+   "sold_date": "3",
+   "distance": "Garaje, pisc."
+  },
+  {
+   "address": "Mirasierra",
+   "price": "860.000 €",
+   "sqft": "142",
+   "price_sqft": "6.056",
+   "sold_date": "3",
+   "distance": "Garaje, pisc."
+  },
+  {
+   "address": "C/ Nuria (Habitaclia)",
+   "price": "~765.000 €",
+   "sqft": "110",
+   "price_sqft": "~6.955",
+   "sold_date": "3",
+   "distance": "Reformado"
+  }
+ ],
+ "comp_summary": {
+  "avg_price": "~640.000 € (6.950 €/m²)",
+  "avg_price_sqft": "595.000 - 690.000 €"
+ },
+ "cashflow": {
+  "items": [
+   {
+    "item": "Renta bruta (escenario base)",
+    "monthly": "1.900 €",
+    "annual": "22.800 €"
+   },
+   {
+    "item": "Gastos (desocupación 5 %, IBI, comunidad, seguros...)",
+    "monthly": "-607 €",
+    "annual": "-7.280 €"
+   },
+   {
+    "item": "NOI (beneficio antes de hipoteca)",
+    "monthly": "1.293 €",
+    "annual": "15.520 €"
+   },
+   {
+    "item": "Hipoteca 80 %, fijo 3,5 %, 30 años",
+    "monthly": "-2.669 €",
+    "annual": "-32.030 €"
+   },
+   {
+    "item": "Flujo de caja neto",
+    "monthly": "-1.376 €",
+    "annual": "-16.510 €"
+   }
+  ]
+ },
+ "investment_metrics": {
+  "cap_rate": "2,1 %",
+  "cap_rate_status": "Muy bajo: inferior al tipo de la hipoteca (3,5 %)",
+  "cash_on_cash": "-8,1 %",
+  "coc_status": "Muy negativo con hipoteca al 80 %",
+  "grm": "32,6",
+  "grm_status": "Muy alto: 33 años de renta bruta",
+  "dscr": "0,48",
+  "dscr_status": "La renta cubre menos de la mitad de la cuota",
+  "one_pct": "0,26 %",
+  "one_pct_status": "Muy por debajo del 1 %",
+  "breakeven": "~3.300 €/mes",
+  "breakeven_status": "Muy por encima de la renta de mercado (1.650-2.300 €)"
+ },
+ "mortgage": {
+  "purchase_price": "743.000 €",
+  "down_payment": "148.600 € + 55.700 € gastos",
+  "loan_amount": "594.400 €",
+  "rate": "3,5 % fijo (Euríbor 3,31 %)",
+  "term": "30 años",
+  "monthly_pi": "2.669 €",
+  "monthly_piti": "~798.700 € (ITP 6 % + 1,5 % gastos)"
+ },
+ "neighborhood": {
+  "scores": {
+   "Colegios": 80,
+   "Seguridad": 80,
+   "Servicios y movilidad": 75,
+   "Demografía y economía": 90,
+   "Crecimiento": 70
+  },
+  "details": [
+   {
+    "factor": "Colegios",
+    "detail": "Mucha oferta a < 1,5 km",
+    "notes": "CEIP Mirasierra, CEIP Juan Sebastián Elcano (4,4/5), Virgen de Mirasierra (concertado y bilingüe), Colegio Alemán a ~3 km"
+   },
+   {
+    "factor": "Seguridad",
+    "detail": "Distrito tranquilo",
+    "notes": "Fuencarral-El Pardo: la mitad de detenciones por habitante que los distritos más conflictivos"
+   },
+   {
+    "factor": "Transporte",
+    "detail": "Metro L9 y Cercanías",
+    "notes": "Intercambiador Mirasierra-Paco de Lucía, Pitis (L7); M-40, M-607 y A-6"
+   },
+   {
+    "factor": "Sanidad",
+    "detail": "Ramón y Cajal, La Paz",
+    "notes": "A 5-7 km; Puerta de Hierro a ~10 km"
+   },
+   {
+    "factor": "Crecimiento",
+    "detail": "Barrio consolidado",
+    "notes": "Arroyo del Fresno, Madrid Nuevo Norte (obras desde mayo de 2026), ampliación de la L1"
+   }
+  ],
+  "demographics": {
+   "population_growth": "Distrito ~257.500 habitantes",
+   "median_age": "Renta per cápita ~29.400 € (+50 % sobre la media de Madrid)",
+   "employment_rate": "Paro en la ciudad de Madrid 7,5 % (3T 2026)",
+   "major_employers": "Cuatro Torres, Las Tablas (Telefónica, BBVA), Arroyo del Fresno"
+  }
+ },
+ "strategies": [
+  {
+   "strategy": "Vivienda habitual",
+   "projected_return": "≈ alquilar + plusvalía",
+   "timeframe": "62/100",
+   "risk": "Compensa con revalorización > 0,5 %/año y > 6-7 años de permanencia"
+  },
+  {
+   "strategy": "Compra para alquilar",
+   "projected_return": "+13 % (5 años, base)",
+   "timeframe": "40/100",
+   "risk": "Flujo de -1.100 a -1.700 €/mes; depende de la revalorización"
+  },
+  {
+   "strategy": "BRRRR",
+   "projected_return": "~60 % recuperado",
+   "timeframe": "12/100",
+   "risk": "Refinanciación con cash-out poco habitual en España"
+  },
+  {
+   "strategy": "Reformar y vender",
+   "projected_return": "-150.000 € (-20 %)",
+   "timeframe": "8/100",
+   "risk": "Regla del 70 %: máximo ~470.000 €"
+  }
+ ],
+ "appreciation_projections": [
+  {
+   "year": "Hoy (estimado)",
+   "conservative": "640.000 €",
+   "moderate": "640.000 €",
+   "aggressive": "640.000 €"
+  },
+  {
+   "year": "Año 1",
+   "conservative": "656.000 €",
+   "moderate": "662.400 €",
+   "aggressive": "672.000 €"
+  },
+  {
+   "year": "Año 3",
+   "conservative": "689.210 €",
+   "moderate": "709.579 €",
+   "aggressive": "740.880 €"
+  },
+  {
+   "year": "Año 5",
+   "conservative": "724.101 €",
+   "moderate": "760.119 €",
+   "aggressive": "816.820 €"
+  },
+  {
+   "year": "Año 10",
+   "conservative": "819.254 €",
+   "moderate": "902.783 €",
+   "aggressive": "1.042.493 €"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "Base",
+   "probability": "n/d",
+   "return": "+26.000 € (+13 %)",
+   "trigger": "Revalorización del 3,5 %/año con LTV del 80 %, neto de venta e impuestos"
+  },
+  {
+   "scenario": "Conservador",
+   "probability": "n/d",
+   "return": "-4.000 € (-2 %)",
+   "trigger": "Revalorización del 2,5 %/año"
+  },
+  {
+   "scenario": "Bajista",
+   "probability": "n/d",
+   "return": "Precios planos",
+   "trigger": "Euríbor por encima del 3 %, stock al alza en Madrid, compraventas -21 %"
+  }
+ ],
+ "recommendation": {
+  "signal": "PRECAUCIÓN: NO A 743.000 €",
+  "suggested_offer": "620.000 - 660.000 €",
+  "summary": "Barrio excelente (79/100), pero el precio está fuera de mercado: 8.076 €/m² es el máximo de la calle y un 58 % más que la media del distrito. El valor razonable ronda los 640.000 €, así que está sobrevalorado entre un 12 y un 16 %. Como inversión en alquiler no funciona: rentabilidad bruta ~3 % y unos -1.376 €/mes con hipoteca. Solo tiene sentido como vivienda propia a largo plazo y en torno a 620.000-660.000 €. Antes, hay que verificar si los 92 m² son útiles: si lo son, el precio por m² construido (~6.750 €/m²) estaría en línea con la calle.",
+  "action_items": [
+   "Preguntar si los 92 m² son útiles o construidos, y el año, la reforma, los baños, la comunidad y el IBI",
+   "Consultar el Catastro y pedir la nota simple",
+   "Pedir una tasación o valoración independiente antes de ofertar",
+   "Pedir oferta vinculante a 2-3 bancos (fija o mixta)",
+   "Visitar el piso a varias horas (ruido del intercambiador, orientación, zonas comunes)"
+  ]
+ },
+ "risk_factors": [
+  {
+   "factor": "Precio fuera de mercado",
+   "probability": "Alta",
+   "impact": "Alto",
+   "notes": "+16 % sobre el valor estimado; la tasación probablemente no llegue"
+  },
+  {
+   "factor": "m² sin aclarar",
+   "probability": "Media",
+   "impact": "Alto",
+   "notes": "Que sean útiles o construidos cambia todo el €/m²"
+  },
+  {
+   "factor": "Flujo de caja negativo",
+   "probability": "Muy alta",
+   "impact": "Alto",
+   "notes": "De -1.100 a -1.700 €/mes si se alquila con hipoteca"
+  },
+  {
+   "factor": "Mercado enfriándose",
+   "probability": "Media",
+   "impact": "Medio",
+   "notes": "Stock en Madrid +8 %, compraventas -21 %, Euríbor al alza"
+  },
+  {
+   "factor": "Edificio de los años 70-90",
+   "probability": "Media",
+   "impact": "Medio",
+   "notes": "Posibles derramas (fachada, ascensor, piscina)"
+  }
+ ]
+}

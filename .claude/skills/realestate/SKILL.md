@@ -99,5 +99,6 @@ All outputs must follow these rules:
 
 All markdown outputs saved to the current working directory.
 PDF reports generated via `Bash(python3 "$(git rev-parse --show-toplevel)"/.claude/skills/realestate/scripts/generate_realestate_pdf.py)`.
+For properties in Spain use `generate_realestate_pdf_es.py` (Spanish, €, m²) with `ejemplo_es.json` as the data template — see `/realestate-report-pdf`.
 
 **DISCLAIMER:** This tool provides AI-generated research and analysis for educational purposes only. It is not financial or investment advice. Real estate investments involve significant risk. Property values, rental estimates, and projections are approximations. Always conduct your own due diligence and consult licensed real estate professionals before making any decisions.
